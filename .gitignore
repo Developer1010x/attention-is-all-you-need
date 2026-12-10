@@ -1,0 +1,15 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# downloaded data, BPE model and training runs (re-created by `make data` / `make train`)
+data/
+runs/
+
+# local secrets, never committed
+.env
+.env.*
+.DS_Store

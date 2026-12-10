@@ -1,0 +1,2 @@
+{"variant": "base", "row": "base", "description": "h=8, d_k=d_v=32", "seed": 1, "steps": 1500, "params": 7577600, "wall_s": 308.4, "valid_ppl": 8.858, "decode_s": 181.9, "valid_bleu_beam": 28.79, "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"}
+{"variant": "base", "row": "base", "description": "h=8, d_k=d_v=32", "seed": 2, "steps": 1500, "params": 7577600, "wall_s": 524.7, "valid_ppl": 8.054, "decode_s": 303.4, "valid_bleu_beam": 33.39, "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"}

@@ -1,0 +1,12 @@
+{"split": "valid", "ck": ["5500"], "beam": 39.3}
+{"split": "test", "ck": ["5500"], "beam": 38.33}
+{"split": "valid", "ck": ["6000"], "beam": 39.78}
+{"split": "test", "ck": ["6000"], "beam": 38.29}
+{"split": "valid", "ck": ["6500"], "beam": 38.94}
+{"split": "test", "ck": ["6500"], "beam": 38.09}
+{"split": "valid", "ck": ["7000"], "beam": 38.65}
+{"split": "test", "ck": ["7000"], "beam": 38.05}
+{"split": "valid", "ck": ["7289"], "beam": 39.21}
+{"split": "test", "ck": ["7289"], "beam": 38.08}
+{"split": "valid", "ck": ["5500", "6000", "6500", "7000", "7289"], "greedy": 40.22, "beam": 40.7}
+{"split": "test", "ck": ["5500", "6000", "6500", "7000", "7289"], "beam": 39.66}

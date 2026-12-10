@@ -1,0 +1,19 @@
+{
+  "name": "base",
+  "params": 26165248,
+  "steps": 7289,
+  "epochs": 57,
+  "train_tgt_tokens": 24841554,
+  "wall_s": 3901.8,
+  "device": "mps",
+  "valid_loss": 3.0141028910038603,
+  "valid_ppl": 7.353421029262916,
+  "checkpoints": [
+    "runs/base/ckpt_0005000.pt",
+    "runs/base/ckpt_0005500.pt",
+    "runs/base/ckpt_0006000.pt",
+    "runs/base/ckpt_0006500.pt",
+    "runs/base/ckpt_0007000.pt",
+    "runs/base/ckpt_0007289.pt"
+  ]
+}
