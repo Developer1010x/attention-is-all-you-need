@@ -27,6 +27,7 @@ code, with ten interview questions and answers.
 - [Reproducing the results](#reproducing-the-results)
 - [Limitations](#limitations)
 - [Repository layout](#repository-layout)
+- [Documentation](#documentation)
 - [Citation](#citation)
 
 ## What is implemented
@@ -136,7 +137,7 @@ describes.
 | beam search, k = 4, α = 0.6 | 38.08 | **39.66** |
 
 On the dev set the averaged model scores 40.22 greedy and 40.70 with the beam. This is a single
-run with a single seed; in the ablation below, seeds of one configuration differ by up to 2.3
+run with a single seed; in the ablation below, seeds of one configuration differ by up to 2.4
 BLEU, so 39.66 is one draw, not a stable figure.
 
 What reproduces from §6.1: **checkpoint averaging helped** (+1.36 greedy, +1.58 beam). That is
@@ -314,8 +315,15 @@ transformer/
   ablate.py     reduced Table 3 sweep
 tests/          pytest suite (markers: slow, data)
 results/        JSON/Markdown results copied from the runs reported here
+docs/           requirements and design
 EXPLAINED.md    paper-to-code walkthrough and interview questions
 ```
+
+## Documentation
+
+- [Requirements](docs/REQUIREMENTS.md)
+- [Design](docs/DESIGN.md)
+- [Explained](EXPLAINED.md)
 
 ## Citation
 

@@ -229,7 +229,7 @@ Linear warm-up for `warmup` steps, then decay ∝ 1/√step. The two branches me
 d_model = 512, warmup = 4000. The `d_model^-0.5` factor lowers the rate for wider models.
 Why warm up? At the start Adam's second-moment estimates are based on very few gradients and
 are unreliable, and (as above) post-LN Transformers have large gradients near the output at
-initialisation; a large step then can push the model somewhere it never recovers from.
+initialisation; a large step can then push the model somewhere it never recovers from.
 `noam_lr` in [`transformer/optim.py`](transformer/optim.py), tested against hand-derived
 values in `test_lr_schedule_matches_equation_3`.
 
